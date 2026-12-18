@@ -7,7 +7,7 @@ Projects for the **Data Structures and Algorithms** course (COMP2421), Faculty o
 | # | Project | Language | Folder |
 |---|---------|----------|--------|
 | 1 | Airport Air Traffic Control (ATC) Simulator | C | [`project1-airport-atc`](1st_Project/) |
-| 2 | University Course Registration System (AVL tree + hash table) | C | [`project2-course-registration`](2ed_project/) |
+| 2 | University Course Registration System (AVL tree + hash table) | C | [`project2-course-registration`](2ed_Project/) |
 | 3 | Shortest Path Between Cities (graph, BFS vs. Dijkstra) | C | [`project3-shortest-path-cities`](3d_Project/) |
 
 Each project folder has its own README with a description, input file format and run instructions.
